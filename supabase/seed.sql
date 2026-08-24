@@ -1,0 +1,17 @@
+-- =============================================================================
+-- Seed Data for Development
+-- Per AGENTS.md §119
+--
+-- IMPORTANT: Never put real production credentials here.
+-- This file is for development/testing only.
+-- =============================================================================
+
+-- The Owner account should be created through Supabase Auth.
+-- After creating a user via Supabase Dashboard or Auth API,
+-- update their profile to OWNER:
+--
+-- UPDATE profiles
+-- SET account_type = 'OWNER'
+-- WHERE email = 'owner@startechindia.com';
+--
+-- Then assign all roles if needed (though Owner has implicit access).
